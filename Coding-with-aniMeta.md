@@ -10,7 +10,7 @@ aniMeta was primarily designed to be an interactive tool for users to rig charac
 # Getting started
 In order to use the commands within aniMeta, the actual plug-in needs to be loaded. Do this via the plug-in manager or via code:
     `import maya.cmds as mc`
-    `mc.loadPlugin( 'aniMeta.py' )
+    `mc.loadPlugin( 'aniMeta.py' )`
 If loading the plug-in was successful, the commands can be used like regulat maya commands in MEL or Python, a python example to export a skinCluster:
     `mc.aniMetaSkinExport( mesh='mySkinnedMesh', file='D:/mySkinWeightsFile.json' )`
 
